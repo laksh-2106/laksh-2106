@@ -1,12 +1,41 @@
 <div align="center">
 
-# 🎬 Explore My Portfolio
+# 👋 Hey, I'm Lakshay Attri
 
-**A cinematic, Netflix-inspired developer portfolio.**
+### Choose Your Experience
 
-[![Open Portfolio](https://img.shields.io/badge/▶%20OPEN%20MY%20PORTFOLIO-E50914?style=for-the-badge&logo=netflix&logoColor=white)](https://laksh-2106.github.io/laksh-2106/)
+<p><i>Explore my work through two different perspectives.</i></p>
 
 </div>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h2>🎬 Portfolio Website</h2>
+      <p><b>The cinematic experience</b></p>
+      <p>Discover my journey, professional experience, technical skills, featured projects and what I'm building next — all in an interactive Netflix-inspired website.</p>
+      <p>
+        <a href="https://laksh-2106.github.io/laksh-2106/">
+          <img src="https://img.shields.io/badge/▶%20EXPLORE%20PORTFOLIO-E50914?style=for-the-badge&logo=netflix&logoColor=white" alt="Explore Portfolio"/>
+        </a>
+      </p>
+      <sub>PERSONAL STORY · SKILLS · PROJECT SHOWCASE</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h2>💻 GitHub Projects</h2>
+      <p><b>The developer workspace</b></p>
+      <p>Explore my repositories, source code, experiments and hands-on work across cloud, Linux, DevOps, monitoring and full-stack development.</p>
+      <p>
+        <a href="https://github.com/laksh-2106?tab=repositories">
+          <img src="https://img.shields.io/badge/⌘%20EXPLORE%20REPOSITORIES-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub Repositories"/>
+        </a>
+      </p>
+      <sub>SOURCE CODE · TECHNICAL WORK · CONTRIBUTIONS</sub>
+    </td>
+  </tr>
+</table>
+
+---
 
 ---
 
