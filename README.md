@@ -104,8 +104,9 @@
 
 ## 📌 Featured Projects
 
-- 🏙️ **[CIVIC](https://civic-lens-rho.vercel.app/)**: full-stack civic issue reporting platform (React, Tailwind CSS, Express.js, MongoDB)
-- 🛒 **Virtual Store**: full-stack e-commerce web application
+- 🛍️ **[LUX Store](https://github.com/laksh-2106/LUX-store)**: Full-stack e-commerce web application that allows users to browse, search, and purchase products online with a seamless shopping experience.
+- 🐳 **[PulseOps – Docker Linux Monitor](https://github.com/laksh-2106/Docker-Linux-monitor)**: PulseOps provides a centralized monitoring dashboard with real-time Linux server metrics, resource utilization, system uptime, and infrastructure health information.
+- 🏙️ **[CIVIC](https://civic-lens-rho.vercel.app/)**: Full-stack civic issue reporting platform (React, Tailwind CSS, Express.js, MongoDB).
 
 ---
 
