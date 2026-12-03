@@ -94,11 +94,11 @@
 
 ## 🌱 Currently Learning
 
-- Advanced AWS (VPC, IAM, CloudWatch, networking)
-- Infrastructure as Code (Terraform)
-- Docker & Kubernetes
-- CI/CD Pipelines
-- System Design
+- Linux System Administration & Bash Scripting
+- Git, GitHub Actions & CI/CD Pipelines
+- Infrastructure as Code (Terraform & Ansible)
+- Containerization & Orchestration (Docker & Kubernetes)
+- Monitoring & Observability (Prometheus, Grafana & Zabbix)
 
 ---
 
